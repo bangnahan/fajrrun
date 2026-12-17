@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 64" fill="none">
+  <!-- Gold Runner Figure (Giat Gerak) -->
+  <circle cx="29" cy="14" r="6.5" fill="#E5C151"/>
+  <path d="M12 25.5L26 22.5L46 25.5L44.5 32L33 30.5L41 50.5L33.5 53L26 37L17.5 48.5L10.5 44L20.5 30L11 32L12 25.5Z" fill="#E5C151"/>
+  <!-- GIAT GERAK Stacked Wordmark -->
+  <text x="58" y="30" fill="#FFFFFF" font-family="Arial Black, Impact, sans-serif" font-weight="900" font-size="21" letter-spacing="1">GIAT</text>
+  <text x="58" y="51" fill="#FFFFFF" font-family="Arial Black, Impact, sans-serif" font-weight="900" font-size="21" letter-spacing="1">GERAK</text>
+</svg>
